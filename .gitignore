@@ -1,0 +1,6 @@
+# 本地预览文件与系统缓存不提交到 GitHub Profile 仓库
+preview.html
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
